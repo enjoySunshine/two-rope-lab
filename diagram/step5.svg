@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="960" viewBox="0 0 1280 960">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="640.0" y="56" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" fill="#111827">三个人 · 两段绳子 · 手动五步后的位置（节拍器关闭，只保留第五步）</text>
+<rect x="78" y="118" width="874" height="714" fill="#fcfcfd" stroke="#d1d5db" stroke-width="1.5" rx="8"/>
+<line x1="145.43" y1="130" x2="145.43" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="237.83" y1="130" x2="237.83" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="330.22" y1="130" x2="330.22" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="422.61" y1="130" x2="422.61" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="515.00" y1="130" x2="515.00" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="607.39" y1="130" x2="607.39" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="699.78" y1="130" x2="699.78" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="792.17" y1="130" x2="792.17" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="884.57" y1="130" x2="884.57" y2="820" stroke="#eef0f3" stroke-width="1"/>
+<line x1="90" y1="764.57" x2="940" y2="764.57" stroke="#eef0f3" stroke-width="1"/>
+<line x1="90" y1="672.17" x2="940" y2="672.17" stroke="#eef0f3" stroke-width="1"/>
+<line x1="90" y1="579.78" x2="940" y2="579.78" stroke="#eef0f3" stroke-width="1"/>
+<line x1="90" y1="487.39" x2="940" y2="487.39" stroke="#eef0f3" stroke-width="1"/>
+<line x1="90" y1="395.00" x2="940" y2="395.00" stroke="#eef0f3" stroke-width="1"/>
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L8,3 L0,6 Z" fill="#9ca3af"/>
+</marker>
+</defs>
+<line x1="145.43" y1="764.57" x2="159.90" y2="660.13" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<line x1="237.83" y1="395.00" x2="287.80" y2="467.39" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<line x1="884.57" y1="672.17" x2="770.15" y2="631.83" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<line x1="159.90" y1="660.13" x2="287.80" y2="467.39" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="287.80" y1="467.39" x2="770.15" y2="631.83" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="187.51" y="561.14" width="116" height="30" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2" opacity="0.96"/>
+<text x="245.51" y="582.14" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" fill="#1d4ed8" font-weight="600">25.0361</text>
+<rect x="479.36" y="508.00" width="116" height="30" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2" opacity="0.96"/>
+<text x="537.36" y="529.00" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" fill="#1d4ed8" font-weight="600">55.1584</text>
+<circle cx="145.43" cy="764.57" r="9" fill="#ffffff" stroke="#374151" stroke-width="2.2"/>
+<circle cx="237.83" cy="395.00" r="9" fill="#ffffff" stroke="#374151" stroke-width="2.2"/>
+<circle cx="884.57" cy="672.17" r="9" fill="#ffffff" stroke="#374151" stroke-width="2.2"/>
+<circle cx="159.90" cy="660.13" r="10" fill="#111827"/>
+<circle cx="287.80" cy="467.39" r="10" fill="#111827"/>
+<circle cx="770.15" cy="631.83" r="10" fill="#111827"/>
+<text x="175.90" y="690.13" text-anchor="start" font-family="Noto Sans CJK SC" font-size="16.5" fill="#111827" font-weight="600">左边（第五步） 1.5660, 11.3036</text>
+<text x="129.43" y="740.57" text-anchor="start" font-family="Noto Sans CJK SC" font-size="14.5" fill="#6b7280">出发 0, 0</text>
+<text x="287.80" y="445.39" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="16.5" fill="#111827" font-weight="600">中间（第五步） 15.4086, 32.1648</text>
+<text x="237.83" y="423.00" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="14.5" fill="#6b7280">出发 10, 40</text>
+<text x="754.15" y="665.83" text-anchor="end" font-family="Noto Sans CJK SC" font-size="16.5" fill="#111827" font-weight="600">右边（第五步） 67.6167, 14.3669</text>
+<text x="900.57" y="644.17" text-anchor="end" font-family="Noto Sans CJK SC" font-size="14.5" fill="#6b7280">出发 80, 10</text>
+<rect x="975" y="150" width="270" height="560" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="995" y="188" font-family="Noto Sans CJK SC" font-size="19" font-weight="700" fill="#111827">场记（两段分开记）</text>
+<text x="995" y="222" font-family="Noto Sans CJK SC" font-size="15" font-weight="600" fill="#374151">初始长度 → 第五步长度</text>
+<text x="995" y="250" font-family="Noto Sans CJK SC" font-size="15.5" font-weight="600" fill="#1d4ed8">第一段（左边—中间）</text>
+<text x="1007" y="276" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#374151">41.2311 → 25.0361</text>
+<text x="1007" y="302" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#6b7280">松弛长度 25（不写在线上）</text>
+<text x="1007" y="328" font-family="Noto Sans CJK SC" font-size="15.5" font-weight="700" fill="#b45309">第一段余下 0.0361</text>
+<text x="995" y="362" font-family="Noto Sans CJK SC" font-size="15.5" font-weight="600" fill="#1d4ed8">第二段（中间—右边）</text>
+<text x="1007" y="388" font-family="Noto Sans CJK SC" font-size="15" font-weight="400" fill="#374151">76.1577 → 55.1584</text>
+<text x="1007" y="414" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#6b7280">松弛长度 55（不写在线上）</text>
+<text x="1007" y="440" font-family="Noto Sans CJK SC" font-size="15.5" font-weight="700" fill="#b45309">第二段余下 0.1584</text>
+<text x="995" y="474" font-family="Noto Sans CJK SC" font-size="15" font-weight="600" fill="#111827">两段都还没收紧；</text>
+<text x="995" y="500" font-family="Noto Sans CJK SC" font-size="15" font-weight="600" fill="#111827">第二段余得更多。</text>
+<text x="995" y="530" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">余量按两段分别记录，</text>
+<text x="995" y="554" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">不合并成 0.1945。</text>
+<text x="995" y="588" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">左边—右边之间没有绳子，</text>
+<text x="995" y="612" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">画面上不连第三条线。</text>
+<text x="995" y="646" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="600" fill="#374151">中间点 15.4086, 32.1648</text>
+<text x="995" y="670" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">是两段的接头，</text>
+<text x="995" y="694" font-family="Noto Sans CJK SC" font-size="14.5" font-weight="400" fill="#4b5563">不是任何一段的中点。</text>
+<rect x="975" y="720" width="270" height="128" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="995" y1="748" x2="1035" y2="748" stroke="#1d4ed8" stroke-width="3.2" stroke-linecap="round"/>
+<text x="1047" y="754" font-family="Noto Sans CJK SC" font-size="15" fill="#1f2937">绳子（两段分开）</text>
+<circle cx="1015" cy="778" r="8" fill="#111827"/>
+<text x="1047" y="784" font-family="Noto Sans CJK SC" font-size="15" fill="#1f2937">第五步的人（实心）</text>
+<circle cx="1015" cy="808" r="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<text x="1047" y="814" font-family="Noto Sans CJK SC" font-size="15" fill="#1f2937">出发位置（空心小圆）</text>
+<line x1="995" y1="835" x2="1035" y2="835" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="1047" y="841" font-family="Noto Sans CJK SC" font-size="15" fill="#1f2937">灰虚线：五步移动方向</text>
+</svg>
